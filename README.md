@@ -119,6 +119,7 @@ LeetCode
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/pragatidh/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/pragatidh/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/pragatidh/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3983-subsequence-after-one-replacement](https://github.com/pragatidh/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -280,6 +281,7 @@ LeetCode
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pragatidh/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/pragatidh/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/pragatidh/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
