@@ -102,6 +102,7 @@ LeetCode
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/pragatidh/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pragatidh/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/pragatidh/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/pragatidh/leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -124,6 +125,7 @@ LeetCode
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/pragatidh/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/pragatidh/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/pragatidh/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/pragatidh/leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/pragatidh/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
@@ -305,6 +307,7 @@ LeetCode
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/pragatidh/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pragatidh/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/pragatidh/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/pragatidh/leetcode/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
