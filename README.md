@@ -65,6 +65,7 @@ LeetCode
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/pragatidh/leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/pragatidh/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pragatidh/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pragatidh/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -391,4 +392,8 @@ LeetCode
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/pragatidh/leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pragatidh/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
